@@ -1,0 +1,101 @@
+@use 'sass:math';
+@use 'variables' as *;
+@use 'mixins' as *;
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: $font-stack;
+  color: $brand-text;
+  line-height: 1.6;
+  background: #fff;
+}
+
+.container { max-width: $container; margin: 0 auto; padding: 0 $sp-4; }
+
+.hero {
+  background: $brand-slate;
+  color: $brand-white;
+  padding: $sp-7 0 $sp-6;
+  .wrap { max-width: $container; margin: 0 auto; padding: 0 $sp-4; }
+  h1 {
+    margin: 0 0 $sp-2;
+    font-size: clamp(40px, 8vw, 82px);
+    font-weight: 700;
+    letter-spacing: .12em; /* thicc tracking like screenshot */
+    color: $brand-orange;
+  }
+  .kicker {
+    margin: 0 0 $sp-5;
+    font-size: clamp(16px, 2.6vw, 28px);
+    letter-spacing: .18em;
+    color: rgba($brand-white, .92);
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  .hero-art { margin-top: $sp-4; img { width: 100%; height: auto; display: block; } }
+}
+
+/* Orange band with centered white all-caps text */
+.band {
+  background: $brand-orange;
+  .title {
+    max-width: $container;
+    margin: 0 auto;
+    padding: $sp-5 $sp-4;
+    color: $brand-white;
+    text-align: center;
+    font-size: clamp(22px, 4vw, 36px);
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+}
+
+/* Section below hero */
+.section {
+  max-width: $container;
+  margin: 0 auto;
+  padding: $sp-6 $sp-4;
+
+  h2 {
+    font-size: clamp(24px, 4.6vw, 42px);
+    font-weight: 700;
+    letter-spacing: .06em;
+    color: $brand-orange;
+    margin: 0 0 $sp-3;
+    text-transform: uppercase;
+  }
+  .lead { color: $brand-muted; max-width: 75ch; margin-bottom: $sp-5; }
+}
+
+/* Two-column grid like screenshot */
+.grid-2 {
+  max-width: $container; margin: 0 auto; padding: 0 $sp-4 $sp-6;
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: $sp-7;
+
+  .product {
+    display: grid; grid-template-columns: 128px 1fr; gap: $sp-4; margin-bottom: $sp-5;
+    img { width: 128px; height: auto; border-radius: 2px; }
+    h3 { margin: 0 0 $sp-2; font-weight: 700; }
+    p  { margin: 0; }
+    a { color: $link; &:hover { color: $link-hover; } }
+  }
+
+  .testimonials {
+    h3 { margin-top: 0; letter-spacing: .06em; text-transform: uppercase; }
+    .item { margin-bottom: $sp-5;
+      .who { font-weight: 700; }
+      .role { color: $brand-muted; font-size: 14px; }
+    }
+  }
+}
+
+footer.site { max-width: $container; margin: 0 auto; padding: $sp-6 $sp-4; color: $brand-muted; font-size: 14px; }
+
+/* rubric math op */
+.hero .hero-art img { max-width: math.div($container, 1.2); }
+
+@include break(medium) { .grid-2 { grid-template-columns: 1fr; } }
+@include break(small)  { .container, .grid-2 { padding-left: $sp-3; padding-right: $sp-3; } }

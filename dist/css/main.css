@@ -1,0 +1,219 @@
+header.site {
+  background: linear-gradient(0deg, #3a4148, #343a40);
+  color: #ffffff;
+  padding: 24px 0 16px;
+}
+header.site .bar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header.site .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header.site .logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+header.site .logo .brand {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+}
+header.site .logo .tag {
+  font-size: 12px;
+  opacity: 0.85;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+header.site nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 32px;
+}
+header.site nav ul li a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+header.site nav ul li a:hover {
+  color: #ff6d55;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+  color: #1f2328;
+  line-height: 1.6;
+  background: #fff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.hero {
+  background: #3a4148;
+  color: #ffffff;
+  padding: 48px 0 32px;
+}
+.hero .wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(40px, 8vw, 82px);
+  font-weight: 700;
+  letter-spacing: 0.12em; /* thicc tracking like screenshot */
+  color: #ee5a3f;
+}
+.hero .kicker {
+  margin: 0 0 24px;
+  font-size: clamp(16px, 2.6vw, 28px);
+  letter-spacing: 0.18em;
+  color: rgba(255, 255, 255, 0.92);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.hero .hero-art {
+  margin-top: 16px;
+}
+.hero .hero-art img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Orange band with centered white all-caps text */
+.band {
+  background: #ee5a3f;
+}
+.band .title {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(22px, 4vw, 36px);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Section below hero */
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+.section h2 {
+  font-size: clamp(24px, 4.6vw, 42px);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #ee5a3f;
+  margin: 0 0 12px;
+  text-transform: uppercase;
+}
+.section .lead {
+  color: #5a6472;
+  max-width: 75ch;
+  margin-bottom: 24px;
+}
+
+/* Two-column grid like screenshot */
+.grid-2 {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px 32px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+}
+.grid-2 .product {
+  display: grid;
+  grid-template-columns: 128px 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.grid-2 .product img {
+  width: 128px;
+  height: auto;
+  border-radius: 2px;
+}
+.grid-2 .product h3 {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+.grid-2 .product p {
+  margin: 0;
+}
+.grid-2 .product a {
+  color: #286cdf;
+}
+.grid-2 .product a:hover {
+  color: #194ea3;
+}
+.grid-2 .testimonials h3 {
+  margin-top: 0;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.grid-2 .testimonials .item {
+  margin-bottom: 24px;
+}
+.grid-2 .testimonials .item .who {
+  font-weight: 700;
+}
+.grid-2 .testimonials .item .role {
+  color: #5a6472;
+  font-size: 14px;
+}
+
+footer.site {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  color: #5a6472;
+  font-size: 14px;
+}
+
+/* rubric math op */
+.hero .hero-art img {
+  max-width: 916.6666666667px;
+}
+
+@media (max-width: 900px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .container, .grid-2 {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+/*# sourceMappingURL=main.css.map */

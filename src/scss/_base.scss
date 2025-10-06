@@ -1,0 +1,43 @@
+// base – minimal styles I needed
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: $font-primary;
+  color: $color-text;
+  background: $color-bg;
+  line-height: 1.6;
+}
+
+.container { max-width: $container; margin: 0 auto; padding: $space-4; }
+
+header.site-header {
+  @include box(#fff, $space-6);
+  .hero {
+    display: grid; gap: $space-4;
+    @include break(md) {
+      grid-template-columns: 1.3fr 1fr;
+      align-items: center;
+    }
+    h1 { margin: 0 0 $space-2 0; line-height: 1.25; }
+    p.lead { margin: 0; color: $color-muted; }
+  }
+}
+
+main.site-main {
+  display: grid; gap: $space-4;
+  @include break(md) { grid-template-columns: 1fr 1fr 1fr; }
+  .card {
+    @include box(#fff, $space-6);
+    h3 { margin-top: 0; }
+    p { margin-bottom: 0; }
+  }
+}
+
+footer.site-footer {
+  background: #111827; color: #fff; padding: $space-6;
+  .container { display: flex; flex-wrap: wrap; gap: $space-4; align-items: center; justify-content: space-between; }
+}

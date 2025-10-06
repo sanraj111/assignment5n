@@ -1,0 +1,42 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+header.site {
+  background: linear-gradient(0deg, $brand-slate, $brand-slate-2);
+  color: $brand-white;
+  padding: $sp-5 0 $sp-4;
+
+  .bar {
+    max-width: $container;
+    margin: 0 auto;
+    padding: 0 $sp-4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    display: flex; align-items: center; gap: $sp-3;
+    img { height: 40px; width: auto; display: block; }
+    .brand { font-weight: 700; letter-spacing: .02em; text-transform: lowercase; }
+    .tag   { font-size: 12px; opacity: .85; letter-spacing: .08em; text-transform: uppercase; }
+  }
+
+  nav {
+    ul {
+      list-style: none; margin: 0; padding: 0;
+      display: flex; gap: $sp-6;
+      li {
+        a {
+          color: rgba($brand-white, .9);
+          text-decoration: none;
+          font-weight: 700;
+          font-size: 14px;
+          letter-spacing: .06em;
+          text-transform: uppercase;
+          &:hover { color: $brand-orange-2; }
+        }
+      }
+    }
+  }
+}
